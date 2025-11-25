@@ -1,0 +1,144 @@
+{
+  "TaxSettings": {
+    "Year": 2025,
+    "Description": "个人所得税配置文件",
+    "MonthlyStandardDeduction": 5000,
+    "YearlyStandardDeduction": 60000,
+    "MonthlyTaxBrackets": [
+      {
+        "Min": 0,
+        "Max": 5000,
+        "Rate": 0.00,
+        "QuickDeduction": 0
+      },
+      {
+        "Min": 5000,
+        "Max": 8000,
+        "Rate": 0.03,
+        "QuickDeduction": 0
+      },
+      {
+        "Min": 8000,
+        "Max": 17000,
+        "Rate": 0.10,
+        "QuickDeduction": 210
+      },
+      {
+        "Min": 17000,
+        "Max": 30000,
+        "Rate": 0.20,
+        "QuickDeduction": 1410
+      },
+      {
+        "Min": 30000,
+        "Max": 40000,
+        "Rate": 0.25,
+        "QuickDeduction": 2660
+      },
+      {
+        "Min": 40000,
+        "Max": 60000,
+        "Rate": 0.30,
+        "QuickDeduction": 4410
+      },
+      {
+        "Min": 60000,
+        "Max": 85000,
+        "Rate": 0.35,
+        "QuickDeduction": 7160
+      },
+      {
+        "Min": 85000,
+        "Max": 9999999999,
+        "Rate": 0.45,
+        "QuickDeduction": 15160
+      }
+    ],
+    "YearlyTaxBrackets": [
+      {
+        "Min": 0,
+        "Max": 36000,
+        "Rate": 0.03,
+        "QuickDeduction": 0
+      },
+      {
+        "Min": 36000,
+        "Max": 144000,
+        "Rate": 0.10,
+        "QuickDeduction": 2520
+      },
+      {
+        "Min": 144000,
+        "Max": 300000,
+        "Rate": 0.20,
+        "QuickDeduction": 16920
+      },
+      {
+        "Min": 300000,
+        "Max": 420000,
+        "Rate": 0.25,
+        "QuickDeduction": 31920
+      },
+      {
+        "Min": 420000,
+        "Max": 660000,
+        "Rate": 0.30,
+        "QuickDeduction": 52920
+      },
+      {
+        "Min": 660000,
+        "Max": 960000,
+        "Rate": 0.35,
+        "QuickDeduction": 85920
+      },
+      {
+        "Min": 960000,
+        "Max": 9999999999,
+        "Rate": 0.45,
+        "QuickDeduction": 181920
+      }
+    ],
+    "SpecialDeductions": {
+      "ChildEducation": {
+        "Name": "子女教育",
+        "MonthlyAmount": 2000,
+        "Description": "学前教育、学历教育，每个子女2000元/月（有上限）"
+      },
+      "ContinuingEducation": {
+        "Name": "继续教育",
+        "DegreeMonthlyAmount": 400,
+        "VocationalYearlyAmount": 3600,
+        "Description": "学历（学位）教育400元/月，职业资格3600元/年"
+      },
+      "MajorMedical": {
+        "Name": "大病医疗",
+        "YearlyThreshold": 15000,
+        "YearlyMaxAmount": 80000,
+        "Description": "扣除医保报销后个人承担超过15000元的部分，最高80000元/年"
+      },
+      "HousingLoanInterest": {
+        "Name": "住房贷款利息",
+        "MonthlyAmount": 1000,
+        "Description": "首套住房贷款利息，1000元/月"
+      },
+      "HousingRent": {
+        "Name": "住房租金",
+        "MajorCityAmount": 1500,
+        "MediumCityAmount": 1100,
+        "SmallCityAmount": 800,
+        "Description": "直辖市/省会/计划单列市1500元/月，人口>100万城市1100元/月，其他800元/月"
+      },
+      "ElderlySupport": {
+        "Name": "赡养老人",
+        "OnlyChildAmount": 3000,
+        "SharedMaxAmount": 1500,
+        "Description": "独生子女3000元/月，非独生子女每人分摊不超过1500元/月"
+      },
+      "InfantCare": {
+        "Name": "婴幼儿照护",
+        "MonthlyAmount": 2000,
+        "Description": "3岁以下婴幼儿，2000元/月（有上限）"
+      }
+    }
+  }
+}
